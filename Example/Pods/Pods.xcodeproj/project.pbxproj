@@ -1,0 +1,845 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		128183C6EDF5450CB35660F9DD61D1C5 /* HHBlockKit-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 0A0164E0AE26BBC24AFA78541FBE91CA /* HHBlockKit-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		148E62F709677AF1B43E7BAA8CB9D34E /* UICollectionViewFlowLayout+HHCollectionViewFlowLayout.m in Sources */ = {isa = PBXBuildFile; fileRef = E71DC689890E0528E6EF6F4C5BBB711C /* UICollectionViewFlowLayout+HHCollectionViewFlowLayout.m */; };
+		1FB13107039DD10D09199131D651DD43 /* HHBlockHeader.h in Headers */ = {isa = PBXBuildFile; fileRef = 88684929970B65B8947DB51132805CD5 /* HHBlockHeader.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		1FF31DB19284499EBB090BC0B8D8D2FA /* UITextView+HHBlockTextView.m in Sources */ = {isa = PBXBuildFile; fileRef = 148262D5E97E2C89F0ABA92180F61C99 /* UITextView+HHBlockTextView.m */; };
+		276EAFE8E8254B3EF5BB9EAE3D3C29E6 /* UITextField+HHBlockTextField.h in Headers */ = {isa = PBXBuildFile; fileRef = DF91C06685548954D7CBE4D754E4DD46 /* UITextField+HHBlockTextField.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		2EE05DA370F7D3BC76A7E4BA92BC6F72 /* UIButton+HHBlockButton.m in Sources */ = {isa = PBXBuildFile; fileRef = 6B2D585167DD4F349223266F31EBA2FD /* UIButton+HHBlockButton.m */; };
+		3356A0EF13F218AE9D3185907B4121A1 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		3EF8AB199F7F393D1940E229A00EF7C5 /* Pods-HHBlockKit_Tests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 2221A62DF08A8B05D2DFCF36B57BA171 /* Pods-HHBlockKit_Tests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		494E4217B5AA7D935A37938B53FD0AF2 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		4C02970CAF3432DAAB5A6866B9B40BD5 /* UILabel+HHBlockLabel.m in Sources */ = {isa = PBXBuildFile; fileRef = EF931F0371EF85BF5F8D174B5D35341E /* UILabel+HHBlockLabel.m */; };
+		57FE4366FDE70301E4AF4EF3564857CA /* UIImageView+HHBlockImageView.m in Sources */ = {isa = PBXBuildFile; fileRef = 272F25C897B7DD1D80B06C996E0EBCFB /* UIImageView+HHBlockImageView.m */; };
+		5DC4B235CBB9CE01EB3CFCD038477149 /* UIView+HHBlockView.h in Headers */ = {isa = PBXBuildFile; fileRef = 928C862A99EE815AD9FD3C8B86352A49 /* UIView+HHBlockView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6C5AB4E7638F274908D908933F630BFE /* UITableView+HHBlockTableView.m in Sources */ = {isa = PBXBuildFile; fileRef = 4EC114FBBD6304926459DBA464BC6AEB /* UITableView+HHBlockTableView.m */; };
+		6E6332C2ACA1328DD71BA261F3AAE50D /* UITextView+HHBlockTextView.h in Headers */ = {isa = PBXBuildFile; fileRef = 4DEDC1035935C0E08498A8CC7F9A005C /* UITextView+HHBlockTextView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6FC854757B93C8655DB334C33434D052 /* HHMacro.h in Headers */ = {isa = PBXBuildFile; fileRef = 544AA7A549A084EEA01CADB050D56B4E /* HHMacro.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		84A33A967B20EECB9ACD6383C06B2D5B /* UICollectionView+HHBlockCollectionView.h in Headers */ = {isa = PBXBuildFile; fileRef = A4E000CB5D228D78FFB304C58A799353 /* UICollectionView+HHBlockCollectionView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		97A7322143CB1992ED8341997A76B30E /* UITableView+HHBlockTableView.h in Headers */ = {isa = PBXBuildFile; fileRef = 96A842F86C868EFD3F6628D07B71CFC8 /* UITableView+HHBlockTableView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		97B7E59DBB55E0BD24A09E46B098E133 /* Pods-HHBlockKit_Tests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 16710932421C871E83D322E0FFC02876 /* Pods-HHBlockKit_Tests-dummy.m */; };
+		981CA0BAEDE251B2AC490F602867F3ED /* UIImageView+HHBlockImageView.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C22862062233F252E98672C3B00CB28 /* UIImageView+HHBlockImageView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		A2E93CE4053C89BE131F0528E228E213 /* Pods-HHBlockKit_Example-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 2D6A8F3C926C390F4343CFDC6638626C /* Pods-HHBlockKit_Example-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		AC761B1F8485563733577D5D1A293AF9 /* UIButton+HHBlockButton.h in Headers */ = {isa = PBXBuildFile; fileRef = F1AD80F8181098DA4F75EF047BD6E04F /* UIButton+HHBlockButton.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B417911B4D771B018F6F82F83DF9A4A9 /* UICollectionView+HHBlockCollectionView.m in Sources */ = {isa = PBXBuildFile; fileRef = 74227EB9A083AD8B4C7C800B360FB945 /* UICollectionView+HHBlockCollectionView.m */; };
+		B93C85016016F0040997D85E4359AFE6 /* UICollectionViewFlowLayout+HHCollectionViewFlowLayout.h in Headers */ = {isa = PBXBuildFile; fileRef = B11621B42AB507F3AFCD7CA1203275AC /* UICollectionViewFlowLayout+HHCollectionViewFlowLayout.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		BECEE3D705891FC5ED156048B35CB706 /* UIView+HHBlockView.m in Sources */ = {isa = PBXBuildFile; fileRef = 93A8D67DE353753F0B8B804DA99FCC79 /* UIView+HHBlockView.m */; };
+		DA273DBAB15A04132974B654C5639667 /* UILabel+HHBlockLabel.h in Headers */ = {isa = PBXBuildFile; fileRef = B6963152EBD022D8F48E148BB5D907AB /* UILabel+HHBlockLabel.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		DB7D5C9DB8D4D957A1F7E2DB97BA6D18 /* UITextField+HHBlockTextField.m in Sources */ = {isa = PBXBuildFile; fileRef = 3A6DF8DFD676822ADC4D49A5CF52D656 /* UITextField+HHBlockTextField.m */; };
+		EB6504B3BCA551912171D87A733D4ECC /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		EFBA6CE0E7425AF608FDBF6376056633 /* Pods-HHBlockKit_Example-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 07F8075126A83FAD1BD6A25ACD8AF44D /* Pods-HHBlockKit_Example-dummy.m */; };
+		FC2A21F29A8E86D4B02D2A5A13B0FB15 /* HHBlockKit-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 15DE136AA0913DE8A616AF393C9B35AA /* HHBlockKit-dummy.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3E075842146F5EB41352B1167B286D92 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0F07F014C8B07F517A2F6BCBD88CCE59;
+			remoteInfo = "Pods-HHBlockKit_Example";
+		};
+		A81AE653BCE2F5472FAC6BFBACC0CF90 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 67A5B7DCFBC792DD91897F98D6EA0DB2;
+			remoteInfo = HHBlockKit;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		07F8075126A83FAD1BD6A25ACD8AF44D /* Pods-HHBlockKit_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-HHBlockKit_Example-dummy.m"; sourceTree = "<group>"; };
+		0A0164E0AE26BBC24AFA78541FBE91CA /* HHBlockKit-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "HHBlockKit-umbrella.h"; sourceTree = "<group>"; };
+		0AC92C371FA62812BFB66A2480867866 /* Pods-HHBlockKit_Tests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-HHBlockKit_Tests-acknowledgements.plist"; sourceTree = "<group>"; };
+		1375320B6EC9E20F7FD8FD57DB0EBD3F /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		1479B9ED67580F6915DE94FDF1AFAB40 /* Pods-HHBlockKit_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-HHBlockKit_Example.debug.xcconfig"; sourceTree = "<group>"; };
+		148262D5E97E2C89F0ABA92180F61C99 /* UITextView+HHBlockTextView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UITextView+HHBlockTextView.m"; path = "HHBlockKit/Classes/UITextView+HHBlockTextView.m"; sourceTree = "<group>"; };
+		15DE136AA0913DE8A616AF393C9B35AA /* HHBlockKit-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "HHBlockKit-dummy.m"; sourceTree = "<group>"; };
+		16710932421C871E83D322E0FFC02876 /* Pods-HHBlockKit_Tests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-HHBlockKit_Tests-dummy.m"; sourceTree = "<group>"; };
+		2221A62DF08A8B05D2DFCF36B57BA171 /* Pods-HHBlockKit_Tests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-HHBlockKit_Tests-umbrella.h"; sourceTree = "<group>"; };
+		2644C49946E3B79C87D8F0192E0FDA10 /* HHBlockKit-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "HHBlockKit-Info.plist"; sourceTree = "<group>"; };
+		272F25C897B7DD1D80B06C996E0EBCFB /* UIImageView+HHBlockImageView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIImageView+HHBlockImageView.m"; path = "HHBlockKit/Classes/UIImageView+HHBlockImageView.m"; sourceTree = "<group>"; };
+		2C22862062233F252E98672C3B00CB28 /* UIImageView+HHBlockImageView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIImageView+HHBlockImageView.h"; path = "HHBlockKit/Classes/UIImageView+HHBlockImageView.h"; sourceTree = "<group>"; };
+		2D6A8F3C926C390F4343CFDC6638626C /* Pods-HHBlockKit_Example-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-HHBlockKit_Example-umbrella.h"; sourceTree = "<group>"; };
+		396A7F1A20BE6EB96C0487D138864539 /* HHBlockKit */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = HHBlockKit; path = HHBlockKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		3A6DF8DFD676822ADC4D49A5CF52D656 /* UITextField+HHBlockTextField.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UITextField+HHBlockTextField.m"; path = "HHBlockKit/Classes/UITextField+HHBlockTextField.m"; sourceTree = "<group>"; };
+		477536F9BE4758FAE98ECD50FD0DFF0F /* HHBlockKit.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = HHBlockKit.debug.xcconfig; sourceTree = "<group>"; };
+		4DEDC1035935C0E08498A8CC7F9A005C /* UITextView+HHBlockTextView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UITextView+HHBlockTextView.h"; path = "HHBlockKit/Classes/UITextView+HHBlockTextView.h"; sourceTree = "<group>"; };
+		4EC114FBBD6304926459DBA464BC6AEB /* UITableView+HHBlockTableView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UITableView+HHBlockTableView.m"; path = "HHBlockKit/Classes/UITableView+HHBlockTableView.m"; sourceTree = "<group>"; };
+		52DAB41FEEAF23398C5A5C6D8458DDD4 /* Pods-HHBlockKit_Tests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-HHBlockKit_Tests.modulemap"; sourceTree = "<group>"; };
+		544AA7A549A084EEA01CADB050D56B4E /* HHMacro.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = HHMacro.h; path = HHBlockKit/Classes/HHMacro.h; sourceTree = "<group>"; };
+		5B413EEF0323D97312F154164165D3C9 /* Pods-HHBlockKit_Example-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-HHBlockKit_Example-acknowledgements.markdown"; sourceTree = "<group>"; };
+		61FFF5A1CDD24340AB2C81D519445307 /* HHBlockKit.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = HHBlockKit.modulemap; sourceTree = "<group>"; };
+		6B2D585167DD4F349223266F31EBA2FD /* UIButton+HHBlockButton.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIButton+HHBlockButton.m"; path = "HHBlockKit/Classes/UIButton+HHBlockButton.m"; sourceTree = "<group>"; };
+		73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		74227EB9A083AD8B4C7C800B360FB945 /* UICollectionView+HHBlockCollectionView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UICollectionView+HHBlockCollectionView.m"; path = "HHBlockKit/Classes/UICollectionView+HHBlockCollectionView.m"; sourceTree = "<group>"; };
+		762140D9F364B9EBE7C043F408477FCA /* Pods-HHBlockKit_Example */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-HHBlockKit_Example"; path = Pods_HHBlockKit_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		7843FE8AE44D153D9294E5DAF1D3486E /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7853D1279185DAC0805EBA7A599C0360 /* Pods-HHBlockKit_Tests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-HHBlockKit_Tests-Info.plist"; sourceTree = "<group>"; };
+		7DB8B8BBBA7E4D1A5A069542B8F52A80 /* Pods-HHBlockKit_Tests */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-HHBlockKit_Tests"; path = Pods_HHBlockKit_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		858B011A4CF3E9C36F695A282083CF2E /* Pods-HHBlockKit_Example-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-HHBlockKit_Example-frameworks.sh"; sourceTree = "<group>"; };
+		88684929970B65B8947DB51132805CD5 /* HHBlockHeader.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = HHBlockHeader.h; path = HHBlockKit/Classes/HHBlockHeader.h; sourceTree = "<group>"; };
+		928C862A99EE815AD9FD3C8B86352A49 /* UIView+HHBlockView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIView+HHBlockView.h"; path = "HHBlockKit/Classes/UIView+HHBlockView.h"; sourceTree = "<group>"; };
+		93A8D67DE353753F0B8B804DA99FCC79 /* UIView+HHBlockView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIView+HHBlockView.m"; path = "HHBlockKit/Classes/UIView+HHBlockView.m"; sourceTree = "<group>"; };
+		96224AAAA6B2D2520A5A9F95FC59A116 /* Pods-HHBlockKit_Tests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-HHBlockKit_Tests-acknowledgements.markdown"; sourceTree = "<group>"; };
+		96A842F86C868EFD3F6628D07B71CFC8 /* UITableView+HHBlockTableView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UITableView+HHBlockTableView.h"; path = "HHBlockKit/Classes/UITableView+HHBlockTableView.h"; sourceTree = "<group>"; };
+		99A4250159E7A92F90E683401138789E /* Pods-HHBlockKit_Example.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-HHBlockKit_Example.modulemap"; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		A2C3934BA60177AC9049AD4DAC9160F9 /* HHBlockKit.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; path = HHBlockKit.podspec; sourceTree = "<group>"; tabWidth = 2; };
+		A4E000CB5D228D78FFB304C58A799353 /* UICollectionView+HHBlockCollectionView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UICollectionView+HHBlockCollectionView.h"; path = "HHBlockKit/Classes/UICollectionView+HHBlockCollectionView.h"; sourceTree = "<group>"; };
+		B11621B42AB507F3AFCD7CA1203275AC /* UICollectionViewFlowLayout+HHCollectionViewFlowLayout.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UICollectionViewFlowLayout+HHCollectionViewFlowLayout.h"; path = "HHBlockKit/Classes/UICollectionViewFlowLayout+HHCollectionViewFlowLayout.h"; sourceTree = "<group>"; };
+		B6963152EBD022D8F48E148BB5D907AB /* UILabel+HHBlockLabel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UILabel+HHBlockLabel.h"; path = "HHBlockKit/Classes/UILabel+HHBlockLabel.h"; sourceTree = "<group>"; };
+		C142783DADDEEDDED72013E39ABDAE26 /* Pods-HHBlockKit_Example-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-HHBlockKit_Example-acknowledgements.plist"; sourceTree = "<group>"; };
+		C22D02B50DDDF09B474B475B306A8A36 /* Pods-HHBlockKit_Example-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-HHBlockKit_Example-Info.plist"; sourceTree = "<group>"; };
+		CEF13CC4D370434D0B3ACEA3930054FD /* Pods-HHBlockKit_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-HHBlockKit_Tests.release.xcconfig"; sourceTree = "<group>"; };
+		D8DC0636C6DE26F144E185491AC0E2E2 /* HHBlockKit.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = HHBlockKit.release.xcconfig; sourceTree = "<group>"; };
+		DDFCD4F6B9921E602FA2F932941B9AB1 /* Pods-HHBlockKit_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-HHBlockKit_Tests.debug.xcconfig"; sourceTree = "<group>"; };
+		DE0CDAF1FA85D2837D9498F66B153BB9 /* HHBlockKit-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "HHBlockKit-prefix.pch"; sourceTree = "<group>"; };
+		DF91C06685548954D7CBE4D754E4DD46 /* UITextField+HHBlockTextField.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UITextField+HHBlockTextField.h"; path = "HHBlockKit/Classes/UITextField+HHBlockTextField.h"; sourceTree = "<group>"; };
+		E71DC689890E0528E6EF6F4C5BBB711C /* UICollectionViewFlowLayout+HHCollectionViewFlowLayout.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UICollectionViewFlowLayout+HHCollectionViewFlowLayout.m"; path = "HHBlockKit/Classes/UICollectionViewFlowLayout+HHCollectionViewFlowLayout.m"; sourceTree = "<group>"; };
+		EDC3CEFECCB3C2E9E790C6FD05C8B6C6 /* Pods-HHBlockKit_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-HHBlockKit_Example.release.xcconfig"; sourceTree = "<group>"; };
+		EF931F0371EF85BF5F8D174B5D35341E /* UILabel+HHBlockLabel.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UILabel+HHBlockLabel.m"; path = "HHBlockKit/Classes/UILabel+HHBlockLabel.m"; sourceTree = "<group>"; };
+		F1AD80F8181098DA4F75EF047BD6E04F /* UIButton+HHBlockButton.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIButton+HHBlockButton.h"; path = "HHBlockKit/Classes/UIButton+HHBlockButton.h"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3230F28802E566C6B0A66E515E4EB3FE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EB6504B3BCA551912171D87A733D4ECC /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		67C1648A5F009FD2B23A9B75EC57B94B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3356A0EF13F218AE9D3185907B4121A1 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7A34AF4304BB8B049DE25463E4B39792 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				494E4217B5AA7D935A37938B53FD0AF2 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		04F261FAC6F3A5DEAA1787CE64291FE3 /* Pods-HHBlockKit_Example */ = {
+			isa = PBXGroup;
+			children = (
+				99A4250159E7A92F90E683401138789E /* Pods-HHBlockKit_Example.modulemap */,
+				5B413EEF0323D97312F154164165D3C9 /* Pods-HHBlockKit_Example-acknowledgements.markdown */,
+				C142783DADDEEDDED72013E39ABDAE26 /* Pods-HHBlockKit_Example-acknowledgements.plist */,
+				07F8075126A83FAD1BD6A25ACD8AF44D /* Pods-HHBlockKit_Example-dummy.m */,
+				858B011A4CF3E9C36F695A282083CF2E /* Pods-HHBlockKit_Example-frameworks.sh */,
+				C22D02B50DDDF09B474B475B306A8A36 /* Pods-HHBlockKit_Example-Info.plist */,
+				2D6A8F3C926C390F4343CFDC6638626C /* Pods-HHBlockKit_Example-umbrella.h */,
+				1479B9ED67580F6915DE94FDF1AFAB40 /* Pods-HHBlockKit_Example.debug.xcconfig */,
+				EDC3CEFECCB3C2E9E790C6FD05C8B6C6 /* Pods-HHBlockKit_Example.release.xcconfig */,
+			);
+			name = "Pods-HHBlockKit_Example";
+			path = "Target Support Files/Pods-HHBlockKit_Example";
+			sourceTree = "<group>";
+		};
+		148F5C7112C25CB22F3F774B519877BF /* HHBlockKit */ = {
+			isa = PBXGroup;
+			children = (
+				88684929970B65B8947DB51132805CD5 /* HHBlockHeader.h */,
+				544AA7A549A084EEA01CADB050D56B4E /* HHMacro.h */,
+				F1AD80F8181098DA4F75EF047BD6E04F /* UIButton+HHBlockButton.h */,
+				6B2D585167DD4F349223266F31EBA2FD /* UIButton+HHBlockButton.m */,
+				A4E000CB5D228D78FFB304C58A799353 /* UICollectionView+HHBlockCollectionView.h */,
+				74227EB9A083AD8B4C7C800B360FB945 /* UICollectionView+HHBlockCollectionView.m */,
+				B11621B42AB507F3AFCD7CA1203275AC /* UICollectionViewFlowLayout+HHCollectionViewFlowLayout.h */,
+				E71DC689890E0528E6EF6F4C5BBB711C /* UICollectionViewFlowLayout+HHCollectionViewFlowLayout.m */,
+				2C22862062233F252E98672C3B00CB28 /* UIImageView+HHBlockImageView.h */,
+				272F25C897B7DD1D80B06C996E0EBCFB /* UIImageView+HHBlockImageView.m */,
+				B6963152EBD022D8F48E148BB5D907AB /* UILabel+HHBlockLabel.h */,
+				EF931F0371EF85BF5F8D174B5D35341E /* UILabel+HHBlockLabel.m */,
+				96A842F86C868EFD3F6628D07B71CFC8 /* UITableView+HHBlockTableView.h */,
+				4EC114FBBD6304926459DBA464BC6AEB /* UITableView+HHBlockTableView.m */,
+				DF91C06685548954D7CBE4D754E4DD46 /* UITextField+HHBlockTextField.h */,
+				3A6DF8DFD676822ADC4D49A5CF52D656 /* UITextField+HHBlockTextField.m */,
+				4DEDC1035935C0E08498A8CC7F9A005C /* UITextView+HHBlockTextView.h */,
+				148262D5E97E2C89F0ABA92180F61C99 /* UITextView+HHBlockTextView.m */,
+				928C862A99EE815AD9FD3C8B86352A49 /* UIView+HHBlockView.h */,
+				93A8D67DE353753F0B8B804DA99FCC79 /* UIView+HHBlockView.m */,
+				FAD3D2EEA6F2C9B2679236897DFC38B0 /* Pod */,
+				8F1CF894632C77F2D567B451DB65C328 /* Support Files */,
+			);
+			name = HHBlockKit;
+			path = ../..;
+			sourceTree = "<group>";
+		};
+		50C7B2AF26CE2D887F848572E057C4BA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				396A7F1A20BE6EB96C0487D138864539 /* HHBlockKit */,
+				762140D9F364B9EBE7C043F408477FCA /* Pods-HHBlockKit_Example */,
+				7DB8B8BBBA7E4D1A5A069542B8F52A80 /* Pods-HHBlockKit_Tests */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		578452D2E740E91742655AC8F1636D1F /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		6AC854F9C5E39B8899C5C4EE939FA025 /* Development Pods */ = {
+			isa = PBXGroup;
+			children = (
+				148F5C7112C25CB22F3F774B519877BF /* HHBlockKit */,
+			);
+			name = "Development Pods";
+			sourceTree = "<group>";
+		};
+		7A0EA74BB13B2C301144B9DD0241337F /* Pods-HHBlockKit_Tests */ = {
+			isa = PBXGroup;
+			children = (
+				52DAB41FEEAF23398C5A5C6D8458DDD4 /* Pods-HHBlockKit_Tests.modulemap */,
+				96224AAAA6B2D2520A5A9F95FC59A116 /* Pods-HHBlockKit_Tests-acknowledgements.markdown */,
+				0AC92C371FA62812BFB66A2480867866 /* Pods-HHBlockKit_Tests-acknowledgements.plist */,
+				16710932421C871E83D322E0FFC02876 /* Pods-HHBlockKit_Tests-dummy.m */,
+				7853D1279185DAC0805EBA7A599C0360 /* Pods-HHBlockKit_Tests-Info.plist */,
+				2221A62DF08A8B05D2DFCF36B57BA171 /* Pods-HHBlockKit_Tests-umbrella.h */,
+				DDFCD4F6B9921E602FA2F932941B9AB1 /* Pods-HHBlockKit_Tests.debug.xcconfig */,
+				CEF13CC4D370434D0B3ACEA3930054FD /* Pods-HHBlockKit_Tests.release.xcconfig */,
+			);
+			name = "Pods-HHBlockKit_Tests";
+			path = "Target Support Files/Pods-HHBlockKit_Tests";
+			sourceTree = "<group>";
+		};
+		8F1CF894632C77F2D567B451DB65C328 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				61FFF5A1CDD24340AB2C81D519445307 /* HHBlockKit.modulemap */,
+				15DE136AA0913DE8A616AF393C9B35AA /* HHBlockKit-dummy.m */,
+				2644C49946E3B79C87D8F0192E0FDA10 /* HHBlockKit-Info.plist */,
+				DE0CDAF1FA85D2837D9498F66B153BB9 /* HHBlockKit-prefix.pch */,
+				0A0164E0AE26BBC24AFA78541FBE91CA /* HHBlockKit-umbrella.h */,
+				477536F9BE4758FAE98ECD50FD0DFF0F /* HHBlockKit.debug.xcconfig */,
+				D8DC0636C6DE26F144E185491AC0E2E2 /* HHBlockKit.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "Example/Pods/Target Support Files/HHBlockKit";
+			sourceTree = "<group>";
+		};
+		BED2C7DF0DA091BCF5A7A24CC652C846 /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				04F261FAC6F3A5DEAA1787CE64291FE3 /* Pods-HHBlockKit_Example */,
+				7A0EA74BB13B2C301144B9DD0241337F /* Pods-HHBlockKit_Tests */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				6AC854F9C5E39B8899C5C4EE939FA025 /* Development Pods */,
+				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
+				50C7B2AF26CE2D887F848572E057C4BA /* Products */,
+				BED2C7DF0DA091BCF5A7A24CC652C846 /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				578452D2E740E91742655AC8F1636D1F /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		FAD3D2EEA6F2C9B2679236897DFC38B0 /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				A2C3934BA60177AC9049AD4DAC9160F9 /* HHBlockKit.podspec */,
+				1375320B6EC9E20F7FD8FD57DB0EBD3F /* LICENSE */,
+				7843FE8AE44D153D9294E5DAF1D3486E /* README.md */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		3E3708529CCE887202AF972BF2F178D9 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A2E93CE4053C89BE131F0528E228E213 /* Pods-HHBlockKit_Example-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8B859BB227F32DEB7FB089E8EDCD53A2 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1FB13107039DD10D09199131D651DD43 /* HHBlockHeader.h in Headers */,
+				128183C6EDF5450CB35660F9DD61D1C5 /* HHBlockKit-umbrella.h in Headers */,
+				6FC854757B93C8655DB334C33434D052 /* HHMacro.h in Headers */,
+				AC761B1F8485563733577D5D1A293AF9 /* UIButton+HHBlockButton.h in Headers */,
+				84A33A967B20EECB9ACD6383C06B2D5B /* UICollectionView+HHBlockCollectionView.h in Headers */,
+				B93C85016016F0040997D85E4359AFE6 /* UICollectionViewFlowLayout+HHCollectionViewFlowLayout.h in Headers */,
+				981CA0BAEDE251B2AC490F602867F3ED /* UIImageView+HHBlockImageView.h in Headers */,
+				DA273DBAB15A04132974B654C5639667 /* UILabel+HHBlockLabel.h in Headers */,
+				97A7322143CB1992ED8341997A76B30E /* UITableView+HHBlockTableView.h in Headers */,
+				276EAFE8E8254B3EF5BB9EAE3D3C29E6 /* UITextField+HHBlockTextField.h in Headers */,
+				6E6332C2ACA1328DD71BA261F3AAE50D /* UITextView+HHBlockTextView.h in Headers */,
+				5DC4B235CBB9CE01EB3CFCD038477149 /* UIView+HHBlockView.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B4350FD9737B96EDB6A17A4854BF2D2F /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3EF8AB199F7F393D1940E229A00EF7C5 /* Pods-HHBlockKit_Tests-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		0F07F014C8B07F517A2F6BCBD88CCE59 /* Pods-HHBlockKit_Example */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5FECBDA354C3A06BA2B50B28B52B5E35 /* Build configuration list for PBXNativeTarget "Pods-HHBlockKit_Example" */;
+			buildPhases = (
+				3E3708529CCE887202AF972BF2F178D9 /* Headers */,
+				314713BF44B7D162B0691A33A0D06EE7 /* Sources */,
+				67C1648A5F009FD2B23A9B75EC57B94B /* Frameworks */,
+				4BDFC3E2B9BB725507021D95D8D1411A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B182BAA22C93CDB82502906F16A4F24E /* PBXTargetDependency */,
+			);
+			name = "Pods-HHBlockKit_Example";
+			productName = Pods_HHBlockKit_Example;
+			productReference = 762140D9F364B9EBE7C043F408477FCA /* Pods-HHBlockKit_Example */;
+			productType = "com.apple.product-type.framework";
+		};
+		67A5B7DCFBC792DD91897F98D6EA0DB2 /* HHBlockKit */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6EB7D571E33D9A52793A10D774940487 /* Build configuration list for PBXNativeTarget "HHBlockKit" */;
+			buildPhases = (
+				8B859BB227F32DEB7FB089E8EDCD53A2 /* Headers */,
+				25EAD8AAA49A195C45905CBEC9D50C75 /* Sources */,
+				7A34AF4304BB8B049DE25463E4B39792 /* Frameworks */,
+				0E904DA50E234EC2F3F32CD784850FBB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HHBlockKit;
+			productName = HHBlockKit;
+			productReference = 396A7F1A20BE6EB96C0487D138864539 /* HHBlockKit */;
+			productType = "com.apple.product-type.framework";
+		};
+		D0F0D67DA5B561908D3C4B5DBC822F28 /* Pods-HHBlockKit_Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 73B3B07CFCBAA19C4FCF38207F0B1020 /* Build configuration list for PBXNativeTarget "Pods-HHBlockKit_Tests" */;
+			buildPhases = (
+				B4350FD9737B96EDB6A17A4854BF2D2F /* Headers */,
+				A56289D3BFF2AF9CD9044EAE76609853 /* Sources */,
+				3230F28802E566C6B0A66E515E4EB3FE /* Frameworks */,
+				1D29E0C5378A837D839B86A6AAB6895C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				80570596A6562ED9F82DAB51A6D8F99B /* PBXTargetDependency */,
+			);
+			name = "Pods-HHBlockKit_Tests";
+			productName = Pods_HHBlockKit_Tests;
+			productReference = 7DB8B8BBBA7E4D1A5A069542B8F52A80 /* Pods-HHBlockKit_Tests */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1240;
+				LastUpgradeCheck = 1240;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			productRefGroup = 50C7B2AF26CE2D887F848572E057C4BA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				67A5B7DCFBC792DD91897F98D6EA0DB2 /* HHBlockKit */,
+				0F07F014C8B07F517A2F6BCBD88CCE59 /* Pods-HHBlockKit_Example */,
+				D0F0D67DA5B561908D3C4B5DBC822F28 /* Pods-HHBlockKit_Tests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0E904DA50E234EC2F3F32CD784850FBB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1D29E0C5378A837D839B86A6AAB6895C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4BDFC3E2B9BB725507021D95D8D1411A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		25EAD8AAA49A195C45905CBEC9D50C75 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FC2A21F29A8E86D4B02D2A5A13B0FB15 /* HHBlockKit-dummy.m in Sources */,
+				2EE05DA370F7D3BC76A7E4BA92BC6F72 /* UIButton+HHBlockButton.m in Sources */,
+				B417911B4D771B018F6F82F83DF9A4A9 /* UICollectionView+HHBlockCollectionView.m in Sources */,
+				148E62F709677AF1B43E7BAA8CB9D34E /* UICollectionViewFlowLayout+HHCollectionViewFlowLayout.m in Sources */,
+				57FE4366FDE70301E4AF4EF3564857CA /* UIImageView+HHBlockImageView.m in Sources */,
+				4C02970CAF3432DAAB5A6866B9B40BD5 /* UILabel+HHBlockLabel.m in Sources */,
+				6C5AB4E7638F274908D908933F630BFE /* UITableView+HHBlockTableView.m in Sources */,
+				DB7D5C9DB8D4D957A1F7E2DB97BA6D18 /* UITextField+HHBlockTextField.m in Sources */,
+				1FF31DB19284499EBB090BC0B8D8D2FA /* UITextView+HHBlockTextView.m in Sources */,
+				BECEE3D705891FC5ED156048B35CB706 /* UIView+HHBlockView.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		314713BF44B7D162B0691A33A0D06EE7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EFBA6CE0E7425AF608FDBF6376056633 /* Pods-HHBlockKit_Example-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A56289D3BFF2AF9CD9044EAE76609853 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				97B7E59DBB55E0BD24A09E46B098E133 /* Pods-HHBlockKit_Tests-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		80570596A6562ED9F82DAB51A6D8F99B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Pods-HHBlockKit_Example";
+			target = 0F07F014C8B07F517A2F6BCBD88CCE59 /* Pods-HHBlockKit_Example */;
+			targetProxy = 3E075842146F5EB41352B1167B286D92 /* PBXContainerItemProxy */;
+		};
+		B182BAA22C93CDB82502906F16A4F24E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = HHBlockKit;
+			target = 67A5B7DCFBC792DD91897F98D6EA0DB2 /* HHBlockKit */;
+			targetProxy = A81AE653BCE2F5472FAC6BFBACC0CF90 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0926162B29649FF05740C1E498B07E7C /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = EDC3CEFECCB3C2E9E790C6FD05C8B6C6 /* Pods-HHBlockKit_Example.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-HHBlockKit_Example/Pods-HHBlockKit_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-HHBlockKit_Example/Pods-HHBlockKit_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		25AD9454612BF454A1E3DC4CD4FA8C6D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		33B091953F8F504D549DBFEC35B8928E /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D8DC0636C6DE26F144E185491AC0E2E2 /* HHBlockKit.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/HHBlockKit/HHBlockKit-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/HHBlockKit/HHBlockKit-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/HHBlockKit/HHBlockKit.modulemap";
+				PRODUCT_MODULE_NAME = HHBlockKit;
+				PRODUCT_NAME = HHBlockKit;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		8AD6CD0EDB427DB18B6FF5DE204F0C5C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DDFCD4F6B9921E602FA2F932941B9AB1 /* Pods-HHBlockKit_Tests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-HHBlockKit_Tests/Pods-HHBlockKit_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-HHBlockKit_Tests/Pods-HHBlockKit_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		95A4A7420BDAA5566D556F4618E84030 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = CEF13CC4D370434D0B3ACEA3930054FD /* Pods-HHBlockKit_Tests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-HHBlockKit_Tests/Pods-HHBlockKit_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-HHBlockKit_Tests/Pods-HHBlockKit_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		9EB6202D03B2496732D8DF385FECC14C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1479B9ED67580F6915DE94FDF1AFAB40 /* Pods-HHBlockKit_Example.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-HHBlockKit_Example/Pods-HHBlockKit_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-HHBlockKit_Example/Pods-HHBlockKit_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		CA547D2C7E9A8A153DC2B27FBE00B112 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		E35E75DBBFE2C8697DBBB22C4648495D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 477536F9BE4758FAE98ECD50FD0DFF0F /* HHBlockKit.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/HHBlockKit/HHBlockKit-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/HHBlockKit/HHBlockKit-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/HHBlockKit/HHBlockKit.modulemap";
+				PRODUCT_MODULE_NAME = HHBlockKit;
+				PRODUCT_NAME = HHBlockKit;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				25AD9454612BF454A1E3DC4CD4FA8C6D /* Debug */,
+				CA547D2C7E9A8A153DC2B27FBE00B112 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5FECBDA354C3A06BA2B50B28B52B5E35 /* Build configuration list for PBXNativeTarget "Pods-HHBlockKit_Example" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9EB6202D03B2496732D8DF385FECC14C /* Debug */,
+				0926162B29649FF05740C1E498B07E7C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6EB7D571E33D9A52793A10D774940487 /* Build configuration list for PBXNativeTarget "HHBlockKit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E35E75DBBFE2C8697DBBB22C4648495D /* Debug */,
+				33B091953F8F504D549DBFEC35B8928E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		73B3B07CFCBAA19C4FCF38207F0B1020 /* Build configuration list for PBXNativeTarget "Pods-HHBlockKit_Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8AD6CD0EDB427DB18B6FF5DE204F0C5C /* Debug */,
+				95A4A7420BDAA5566D556F4618E84030 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}
